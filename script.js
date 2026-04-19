@@ -6,7 +6,7 @@ const lista= document.querySelector("#ListaTarefas");
 btn.addEventListener('click', () => {
     const Texto=input.value;
     if(Texto===""){
-        alert("Digite algo!O espaço estṕa em branco!");
+        alert("Digite algo! O espaço está em branco!");
         return;
     }
     const Nova=document.createElement('li');
