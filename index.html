@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            label {
+                margin-bottom: 10px;
+            }}
+        input {
+                padding: 10px;
+                border-radius: 6px;
+                border: 1px solid grey;
+                margin-bottom: 10px;
+            }
+        button {
+                padding: 8px;
+                margin-bottom: 10px;
+            }
+    </style>
+</head>
+<body>
+    <form action="#">
+        <h1>DOM Manipulation</h1>
+        <label for="entrada">Digite algo!</label>
+        <input type="text" id="entrada">
+        <button id="botaoAdd">Adicionar</button>
+        <button id="botaoRemove">Apagar Tudo</button>
+        <ul id="ListaTarefas">
+        </ul>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
